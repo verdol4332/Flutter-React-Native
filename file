@@ -1,0 +1,46 @@
+# 📲 HabitTrack – мобільний трекер звичок
+
+![Platform](https://img.shields.io/badge/platform-Android%20%7C%20iOS-blue)
+![GitHub stars](https://img.shields.io/github/stars/username/habittrack?style=social)
+![License](https://img.shields.io/github/license/username/habittrack)
+
+**HabitTrack** — це простий та інтуїтивний мобільний застосунок для створення, відстеження та аналізу щоденних звичок. Доступний для Android та iOS.
+
+---
+
+## 🧩 Функції
+
+- 📅 Календар прогресу
+- 🔔 Нагадування
+- 📊 Статистика виконання
+- 🎨 Темна тема
+- ☁️ Синхронізація з Firebase
+
+---
+
+## 🛠️ Технології
+
+- Flutter 3.10 / Dart  
+  або  
+- React Native + Expo (в залежності від проєкту)
+- Firebase Auth & Firestore
+- Provider / Redux
+- SQLite (локальне зберігання)
+
+---
+
+## 📥 Встановлення
+
+### Клонування
+
+```bash
+git clone https://github.com/username/habittrack.git
+cd habittrack
+
+
+flutter pub get
+flutter run
+
+
+npm install
+npx expo start
